@@ -1,0 +1,15 @@
+*.o
+*.elf
+*.bin
+*.map
+*.lst
+target/
+Cargo.lock
+go.sum
+bin/
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log
+*.tmp

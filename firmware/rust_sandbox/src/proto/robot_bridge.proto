@@ -1,0 +1,19 @@
+syntax = "proto3";
+message RobotTelemetry {
+  uint32 robot_sn = 1;
+  uint64 total_token_cycle = 2;
+  uint32 hold_event_cnt = 3;
+  uint32 lost_pkt_cnt = 4;
+  repeated uint32 latency_histogram_bucket = 5;
+  bool hardware_online_enable = 6;
+  repeated JointState joints =7;
+}
+message JointState {
+  uint8 id =1;
+  int16 angle=2;
+  uint32 temp=3;
+}
+message CloudConfigDown {
+  bytes hyl_script_bin =1;
+  uint32 checksum =2;
+}
